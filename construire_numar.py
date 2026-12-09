@@ -4,7 +4,8 @@
     De exemplu, dacă n=231485, numărul m va fi 315842.
 '''
 
-n = 231485
+# n = 231485
+n = int(input("n = "))
 m = 0
 pas_prefix = 1
 
@@ -13,11 +14,11 @@ while n > 0:
     ultima_cifra = n % 10
 
     if ultima_cifra % 2:
-        #impar 5 1 3 => 315
-        m = ultima_cifra * pas_prefix + m # 
-        print(m)       
+        # impar 5 1 3 => 315
+        m = ultima_cifra * pas_prefix + m
+        print(m)
     else:
-        #par
+        # par
         m = m * 10 + ultima_cifra
         print(m)
     n //= 10

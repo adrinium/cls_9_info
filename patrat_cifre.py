@@ -1,3 +1,5 @@
+# incomplet, construieste stringuri
+
 n = 4
 
 for row in range(n):

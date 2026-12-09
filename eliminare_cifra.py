@@ -4,10 +4,12 @@ că pozițiile cifrelor sunt numerotate începând cu 0, de la dreapta la stâng
 după eliminare n va fi 32845
 '''
 
-n = 320845
-indice = 3
+# n = 320845
+n = int(input("n = "))
+# poz = 3
+poz = int(input("poz = "))
 
-multiplu_de_10 = 10 ** indice
+multiplu_de_10 = 10 ** poz
 
 sufix = n % multiplu_de_10
 print(f"Sufix = {sufix}")
