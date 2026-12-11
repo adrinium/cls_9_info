@@ -1,4 +1,5 @@
 # incomplet, construieste stringuri
+# dat de AI, trebuie corectat
 
 n = 4
 
