@@ -8,7 +8,7 @@ for item in range(2, n):
     for p in range(2, int(item ** 0.5) + 1): # item ** 0.5 inseamna radical din item
         if item % p == 0:
             is_prime = False
-            break
+            break               # oprim bucla for cand am gasit primul divizor
 
     if is_prime:
         print(item, end=' ')

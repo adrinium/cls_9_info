@@ -1,6 +1,8 @@
 '''
-    Se citește de la tastatură un număr natural n. Să se construiască un număr m care să conțină la început cifrele impare
-    ale lui n (în ordinea în care acestea apar în n), iar la final cifrele pare ale lui n (în ordinea inversă a apariției lor în n).
+    Se citește de la tastatură un număr natural n. 
+    Să se construiască un număr m care să conțină la început cifrele impare
+    ale lui n (în ordinea în care acestea apar în n), 
+    iar la final cifrele pare ale lui n (în ordinea inversă a apariției lor în n).
     De exemplu, dacă n=231485, numărul m va fi 315842.
 '''
 

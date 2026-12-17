@@ -1,6 +1,8 @@
 """ 
-    Se citește un număr natural n, apoi o succesiune de n valori întregi reprezentând temperaturile înregistrate la
-    o stație meteorologică pe parcursul a n zile consecutive. Scrie un program care să determine numărul maxim de zile
+    Se citește un număr natural n, apoi o succesiune 
+    de n valori întregi reprezentând temperaturile înregistrate la
+    o stație meteorologică pe parcursul a n zile consecutive. 
+    Scrie un program care să determine numărul maxim de zile
     consecutive pentru care temperaturile au fost negative.
 """
 

@@ -1,6 +1,8 @@
 # oglindirea unui numar
 
-
+# exemplu standard de bucla care interzice
+# utilizatorului sa introduca altceva
+# in afara numerelor intregi
 while True:
     try:
         numar = int(input("introdu un numar intreg: "))

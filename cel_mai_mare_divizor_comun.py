@@ -1,4 +1,4 @@
-#algoritmul lui Euclid
+# algoritmul lui Euclid
 
 deimpartit = int(input('deimpartit = '))
 impartitor = int(input('impartitor = '))
