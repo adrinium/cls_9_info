@@ -1,4 +1,7 @@
-# gaseste cifra maxima a unui numar introdus
+'''
+    gaseste cifra maxima a unui numar introdus
+    Ex: in 45673, cifra maxima este 7
+'''
 
 n = int(input('n = '))
 

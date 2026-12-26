@@ -9,10 +9,13 @@ n = int(input("numar de valori de introdus = "))
 p = int(input("numar pe care verificam multipli = "))
 exista = False
 
+# se poate folosi si for cu range(n)
 while n > 0:
     temp = int(input('numar = '))
     if temp % p == 0:
         exista = True
+        # daca dorim sa ne oprim la primul multiplu adaugam break
+        # break
 
     n -= 1
 
