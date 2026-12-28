@@ -13,8 +13,13 @@ while True:
 oglindit = 0
 
 while numar > 0:
+    # extragem ultima cifra. Ex. din 1234 luam 4
     last_digit = numar % 10
+
+    # adaugam ultima cifra extrasa mai sus
     oglindit = oglindit * 10 + last_digit
+
+    # renuntam la ultima cifra. Ex. 1234 devine 123
     numar = numar // 10
 
 print(f"Ogliditul numarului introdus este: {oglindit}")
