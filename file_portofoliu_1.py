@@ -9,5 +9,5 @@ numbers.sort()
 
 with open("elevi.out", "w") as f_write:
     # construim un string din numbers cu separator " "
-    # functia map este un iterator (bucla) pentru numbers
+    # functia map este un iterator (bucla) pentru numbers. Transforma fiecare element in str
     f_write.write(" ".join(map(str, numbers)))

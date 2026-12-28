@@ -1,4 +1,4 @@
-# oglindirea unui numar
+# oglinditul unui numar
 
 # exemplu standard de bucla care interzice
 # utilizatorului sa introduca altceva
