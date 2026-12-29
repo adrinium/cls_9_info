@@ -12,7 +12,6 @@ De exemplu, pentru lista [3,4,6,8,7,3] funcția va returna valoarea 12
 
 
 def get_numar_total_persoane(lista_validari):
-    indice = 0
     dimensiune_lista = len(lista_validari)
     numar_total_de_persoane = 0
 
@@ -23,6 +22,7 @@ def get_numar_total_persoane(lista_validari):
     return numar_total_de_persoane
 
 
+# Testam functia
 numar_de_porti = int(input('Numar de porti = '))
 lista = []
 for item in range(numar_de_porti):
